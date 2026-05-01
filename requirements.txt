@@ -1,0 +1,5 @@
+numpy
+opencv-python
+Pillow
+python-pptx
+img2pdf
